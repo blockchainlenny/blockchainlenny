@@ -5,7 +5,7 @@
 
 **Now**
 * 🖥️ Running an active FLOP Network testnet validator on dedicated bare metal in Falkenstein (DE), sponsored stake since 28 Nov 2026. Live status: [flop.lennyworks.de](https://flop.lennyworks.de) · onboarding: [flop-labs/network#906](https://github.com/flop-labs/network/issues/906)
-* 🛟 Second testnet validator seat confirmed in #906 on a dedicated server in the Netherlands; onboarding in progress.
+* 🛟 Second testnet validator seat in the active set since session 610 (19 Dec 2026), on a dedicated server in the Netherlands.
 * 📈 Own monitoring for finality participation, uptime, disk growth and network health, with automatic recovery.
 * 🤖 Building with AI coding agents: I own product, architecture and operations; the agents write the code.
 * FLOP Technocore identity: `did:key:z6Mkn5hdfvW4K48B4J2rB61XBr59hh8Y1gkLrZU74Rc1V77S`
